@@ -9,5 +9,10 @@ int main(){
     cout<<&a<<" = "<<ptr<<"\n";
     cout<<&pi<<"\n";
     cout<<ptr2<<endl;
+    cout<<sizeof(ptr)<<endl;
+    cout<<sizeof(a)<<endl;
+
+    int **pptr = &ptr;
+    cout<<&ptr<<" = "<<pptr<<endl;
     return 0;
 }
