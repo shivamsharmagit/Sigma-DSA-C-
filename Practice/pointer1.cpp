@@ -14,5 +14,10 @@ int main(){
 
     int **pptr = &ptr;
     cout<<&ptr<<" = "<<pptr<<endl;
+
+
+    cout<<*ptr<<endl;//dereferencing operator
+    *ptr = 20;//modified a using dereferencing operator
+    cout<<a<<endl;
     return 0;
 }
